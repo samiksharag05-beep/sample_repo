@@ -16,21 +16,16 @@ login-page
 📂 Project Structure
 login-page/
 │── index.html      # Main HTML structure
-│── style.css       # Styles and animations
-│── script.js       # AI greeting + password strength logic
-│── texture.jpg     # Background image (replace with your own aesthetic)
+│── style.css       # Styles 
+│── script.js       # password strength logic
+     # Background image (replace with your own aesthetic)
 
 
-💡 Future Enhancements
-
-🔊 Voice Login using Speech Recognition API
-🤖 Floating AI Chat Assistant for help and FAQs
-🔑 Real Authentication with backend integration (Node.js, Django, Firebase, etc.)
 
 LICENSE
 MIT License
 
-Copyright (c) 2025 [Ayesha Tahreem]
+Copyright (c) 2025 [swati ]
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
